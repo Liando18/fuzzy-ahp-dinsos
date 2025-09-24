@@ -253,18 +253,18 @@
         const chartBobotGlobal = new Chart(ctx, {
             type: 'line',
             data: {
-                labels: <?= json_encode(array_column($hasilGlobal, 'nama')) ?>, // Nama masyarakat
+                labels: <?= json_encode(array_column($hasilGlobal, 'nama')) ?>,
                 datasets: [{
                     label: 'Bobot Global',
-                    data: <?= json_encode(array_column($hasilGlobal, 'total')) ?>, // Nilai bobot global
+                    data: <?= json_encode(array_column($hasilGlobal, 'total')) ?>,
                     borderColor: 'rgba(54, 162, 235, 1)',
                     backgroundColor: 'rgba(54, 162, 235, 0.2)',
                     borderWidth: 2,
-                    tension: 0.3, // bikin garis agak melengkung
+                    tension: 0.3,
                     pointBackgroundColor: 'rgba(54, 162, 235, 1)',
                     pointRadius: 6,
                     pointHoverRadius: 8,
-                    fill: true // isi area bawah garis
+                    fill: true
                 }]
             },
             options: {

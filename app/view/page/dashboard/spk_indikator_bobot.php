@@ -480,7 +480,7 @@
                     },
                     datalabels: {
                         color: '#fff',
-                        formatter: (value, context) => value + '%', // hanya tampil persen
+                        formatter: (value, context) => value + '%',
                         font: {
                             weight: 'bold',
                             size: 12

@@ -42,7 +42,7 @@ if (isset($_POST['import'])) {
                     continue;
                 }
 
-                $i = 3; // Mulai dari kolom ke-4 (C1, C2, ...)
+                $i = 3;
                 foreach ($queryKriteria as $kriteria) {
                     $kodeKriteria = $kriteria['kode_kriteria'];
                     $skalaNilai = $row[$i] ?? null;
