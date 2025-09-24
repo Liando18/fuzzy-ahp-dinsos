@@ -7,7 +7,6 @@ session_start();
 require_once 'app/config/db.php';
 require_once 'app/config/crud.php';
 require_once 'app/config/fungsi.php';
-require_once 'app/config/moora.php';
 require_once 'vendor/simplexlsx-master/src/SimpleXLSX.php';
 
 // Deklarasi Variabel

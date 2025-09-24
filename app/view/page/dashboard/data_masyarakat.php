@@ -74,10 +74,6 @@
                                         Tambah Data
                                     </button>
 
-                                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#importModal">
-                                        Import Excel
-                                    </button>
-
                                     <!-- Form Tambah Data -->
                                     <div class="modal fade" id="tambahModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
                                         <div class="modal-dialog">
@@ -108,33 +104,6 @@
                                         </div>
                                     </div>
                                     <!-- \Form Tambah Data -->
-
-                                    <!-- Form Import Data -->
-                                    <div class="modal fade" id="importModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                                        <div class="modal-dialog">
-                                            <form method="post" class="needs-validation" novalidate enctype="multipart/form-data">
-                                                <div class="modal-content">
-                                                    <div class="modal-header">
-                                                        <h1 class="modal-title fs-5" id="exampleModalLabel">Form Tambah Data</h1>
-                                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                                                    </div>
-                                                    <div class="modal-body">
-                                                        <div class="row">
-                                                            <div class="col-12 mb-3">
-                                                                <label class="form-label">Upload Excel (Format: .xlsx)</label>
-                                                                <input type="file" class="form-control" name="xlsx" accept=".xlsx" required>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="modal-footer">
-                                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                                                        <button type="submit" name="import" class="btn btn-success">Upload</button>
-                                                    </div>
-                                                </div>
-                                            </form>
-                                        </div>
-                                    </div>
-                                    <!-- \Form Import Data -->
                                 </div>
                                 <div class="card-body">
                                     <div class="table-responsive">
